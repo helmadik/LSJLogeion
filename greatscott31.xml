@@ -219,7 +219,10 @@ Please report errors at logeion.uchicago.edu ("Report a Problem").
 <div2 id="crosszaio/s" orig_id="n46070" key="zaio/s" type="gloss" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="ζαιός·">ζαιός</head> <foreign lang="grc">εἶδος ἰχθύος,</foreign> <author>Hsch.</author>, cf. <bibl n="Perseus:abo:phi,0978,001:9:68"><author>Plin.</author> <title>HN</title> 9.68</bibl> (v. <foreign lang="grc">ζαζαῖος</foreign>).</div2>
 
  
-<div2 id="crossza^kallh/s" orig_id="n46071" key="za^kallh/s" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="ζᾰκαλλής">ζακαλλής</head>, <itype lang="grc" opt="n">ές</itype>, (<etym lang="grc" opt="n">κάλλος</etym>) <sense id="n46071.0" n="" level="1" opt="n"><i>very beautiful,</i> <author>Hsch.</author> <orth extent="full" lang="grc" opt="n">ζακελτίδες</orth>, v. ζεκελτίδες.</sense></div2>
+<div2 id="crossza^kallh/s" orig_id="n46071" key="za^kallh/s" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="ζᾰκαλλής">ζακαλλής</head>, <itype lang="grc" opt="n">ές</itype>, (<etym lang="grc" opt="n">κάλλος</etym>) <sense id="n46071.0" n="" level="1" opt="n"><i>very beautiful,</i> <author>Hsch.</author> </sense></div2>
+
+ 
+<div2 id="crosszakelti/des" orig_id="n46071a" key="zakelti/des" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="ζακελτίδες">ζακελτίδες</head>, v. ζεκελτίδες.</div2>
 
  
 <div2 id="crossza^koreu/w" orig_id="n46072" key="za^koreu/w" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="ζᾰκορ-εύω">ζακορεύω</head>, <sense id="n46072.0" n="" level="1" opt="n"><i>to be a <foreign lang="grc">ζάκορος,</foreign></i> <title>IG</title> 3.162.12, <title>CIG</title> 2298 (<placeName>Delos</placeName>).</sense></div2>
@@ -364,7 +367,7 @@ Please report errors at logeion.uchicago.edu ("Report a Problem").
 <div2 id="crossza/xolos" orig_id="n46115" key="za/xolos" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="ζάχολος">ζάχολος</head> [<foreign lang="grc">ᾰ</foreign>], <itype lang="grc" opt="n">ον</itype>, (χολή) <sense id="n46115.0" n="" level="1" opt="n">= ζάκοτος, <bibl n="Perseus:abo:tlg,7000,001:9:524:7" default="NO"><title>AP</title> 9.524.7</bibl>.</sense></div2>
 
  
-<div2 id="crosszaxra_h/s" orig_id="n46116" key="zaxra_h/s" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="ζαχρᾱής">ζαχραής</head>, <itype lang="grc" opt="n">ές</itype>, prob.= <foreign lang="grc">ζάχρηής,</foreign> Epic. in <title>Arch.Pap.</title> 7 p.6.</div2>
+<div2 id="crosszaxra_h/s" orig_id="n46116" key="zaxra_h/s" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="ζαχρᾱής">ζαχραής</head>, <itype lang="grc" opt="n">ές</itype>, prob.= <foreign lang="grc">ζαχρηής,</foreign> Epic. in <title>Arch.Pap.</title> 7 p.6.</div2>
 
  
 <div2 id="crosszaxreih/s" orig_id="n46117" key="zaxreih/s" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="ζαχρειής">ζαχρειής</head>, <sense id="n46117.0" n="" level="1" opt="n">v.l. for ζαχρηής. <pos opt="n">Adv.</pos> <foreign lang="grc">ζαχρειές</foreign> <i>violently,</i> <bibl n="Perseus:abo:tlg,0022,001:290" default="NO"><author>Nic.</author> <title>Th.</title> 290</bibl>.</sense></div2>
