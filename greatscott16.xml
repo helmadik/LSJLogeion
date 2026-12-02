@@ -250,7 +250,7 @@ Please report errors at logeion.uchicago.edu ("Report a Problem").
 <div2 id="crossdaegw/" orig_id="n23183" key="daegw/" type="gloss" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="δαεγώ·">δαεγώ</head> <foreign lang="grc">οἶδα, ἐπίσταμαι,</foreign> <author>Hsch.</author> <orth extent="full" lang="grc" opt="n">δαεινόν·</orth> <foreign lang="grc">κλαύσιμον,</foreign> <author>Id.</author> (leg. <foreign lang="grc">καυσ-</foreign>).</div2>
 
  
-<div2 id="cross*da/eira" orig_id="n23184" key="*da/eira" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="Δάειρα">Δάειρα</head> <pron extent="full" lang="grc" opt="n">[ᾰ]</pron>,<gen lang="grc" opt="n">ἡ</gen>, <sense id="n23184.0" n="" level="1" opt="n"><i>Knowing one,</i> epith. of Persephone at Athens, <bibl n="Perseus:abo:tlg,2329,001:45" default="NO"><author>Pherecyd.</author> 45</bibl> <editor>J.</editor>, <bibl n="Perseus:abo:tlg,0341,002:710"><author>Lyc.</author> 710</bibl>, <title>IG</title> 2.741 <title>Ab</title> 2: <orth extent="full" lang="grc" opt="n">Δαῖρα</orth>, <bibl n="Perseus:abo:tlg,0085,008:277" default="NO"><author>A.</author> <title>Fr.</title> 277</bibl>, <title>IG</title> 2(2).1358.12: <orth extent="full" lang="grc" opt="n">—Δαειρίτης,</orth> <itype lang="grc" opt="n">ου</itype>, <gen lang="grc" opt="n">ὁ</gen>, <i>her priest,</i> <bibl n="Perseus:abo:tlg,0542,001:1:35" default="NO"><author>Poll.</author> 1.35</bibl>.</sense></div2>
+<div2 id="cross*da/eira" orig_id="n23184" key="*da/eira" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="Δάειρα">Δάειρα</head> <pron extent="full" lang="grc" opt="n">[ᾰ]</pron>, <gen lang="grc" opt="n">ἡ</gen>, <sense id="n23184.0" n="" level="1" opt="n"><i>Knowing one,</i> epith. of Persephone at Athens, <bibl n="Perseus:abo:tlg,2329,001:45" default="NO"><author>Pherecyd.</author> 45</bibl> <editor>J.</editor>, <bibl n="Perseus:abo:tlg,0341,002:710"><author>Lyc.</author> 710</bibl>, <title>IG</title> 2.741 <title>Ab</title> 2: <orth extent="full" lang="grc" opt="n">Δαῖρα</orth>, <bibl n="Perseus:abo:tlg,0085,008:277" default="NO"><author>A.</author> <title>Fr.</title> 277</bibl>, <title>IG</title> 2(2).1358.12: <orth extent="full" lang="grc" opt="n">—Δαειρίτης,</orth> <itype lang="grc" opt="n">ου</itype>, <gen lang="grc" opt="n">ὁ</gen>, <i>her priest,</i> <bibl n="Perseus:abo:tlg,0542,001:1:35" default="NO"><author>Poll.</author> 1.35</bibl>.</sense></div2>
 
  
 <div2 id="crossdaei/w" orig_id="n23185" key="daei/w" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="δαείω">δαείω</head>, <orth extent="full" lang="grc" opt="n">δαήμεναι</orth>, v. *δάω.</div2>
@@ -1149,6 +1149,9 @@ Please report errors at logeion.uchicago.edu ("Report a Problem").
 
  
 <div2 id="crossda/rma" orig_id="n23476" key="da/rma" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="δάρμα">δάρμα</head>, <itype lang="grc" opt="n">ατος</itype>, <gen lang="grc" opt="n">τό</gen>, Delph., <sense id="n23476.0" n="" level="1" opt="n">= δέρμα, <title>Michel</title> 995<title>D</title> 35 (ca.400 B.C.).</sense></div2>
+
+ 
+<div2 id="crossdarmo/s" orig_id="n23476a" key="darmo/s" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="δαρμός">δαρμός</head>, <gen lang="grc" opt="n">ὁ</gen><sense id="n23476a.0" n="" level="1" opt="n"><i>flogging, flaying</i>.</sense> [added from Supp.] </div2>
 
  
 <div2 id="crossda_ro/s" orig_id="n23477" key="da_ro/s" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="δᾱρός">δαρός</head>, <orth extent="full" lang="grc" opt="n">δᾱρό-βιος</orth>, <gramGrp opt="n"><gram type="dialect" opt="n">Dor.</gram></gramGrp> for <foreign lang="grc">δηρός, δηρό-βιος</foreign>:<foreign lang="grc">δαρόν</foreign> also expld. by <foreign lang="grc">ἑορτή,</foreign> and <foreign lang="grc">ἄρτος ἄζυμος</foreign> (cf. <foreign lang="grc">δάρατος</foreign>), <author>Hsch.</author></div2>
@@ -2057,7 +2060,7 @@ Please report errors at logeion.uchicago.edu ("Report a Problem").
 <div2 id="crossdei/ra" orig_id="n23772" key="dei/ra" type="gloss" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="δείρα·">δείρα</head> <foreign lang="grc">δείμοιρα</foreign> (leg. <foreign lang="grc">διμοιρία,</foreign> cf. <foreign lang="grc">δεισιάδα</foreign>) <foreign lang="grc">, τράχηλος, διαίρεσις,</foreign> <author>Hsch.</author></div2>
 
  
-<div2 id="crossdeira/dion" orig_id="n23773" key="deira/dion" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="δειράδιον">δειράδιον</head>, <gen lang="grc" opt="n">τό</gen>,<sense id="n23773.0" n="" level="1" opt="n"> <gramGrp opt="n"><gram type="dim" opt="n">Dim. of</gram></gramGrp> δειρή I.2, <bibl n="Perseus:abo:tlg,0542,001:2:235" default="NO"><author>Poll.</author> 2.235</bibl>.</sense></div2>
+<div2 id="crossdeira/dion" orig_id="n23773" key="deira/dion" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="δειράδιον">δειράδιον</head>, <gen lang="grc" opt="n">τό</gen>, <sense id="n23773.0" n="" level="1" opt="n"> <gramGrp opt="n"><gram type="dim" opt="n">Dim. of</gram></gramGrp> δειρή I.2, <bibl n="Perseus:abo:tlg,0542,001:2:235" default="NO"><author>Poll.</author> 2.235</bibl>.</sense></div2>
 
  
 <div2 id="crossdeira/zein" orig_id="n23774" key="deira/zein" type="gloss" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="δειράζειν·">δειράζειν</head> <foreign lang="grc">κλέπτειν,</foreign> <author>Hsch.</author></div2>
