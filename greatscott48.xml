@@ -3507,7 +3507,19 @@ Please report errors at logeion.uchicago.edu ("Report a Problem").
 <div2 id="crossmu^li/ths" orig_id="n69132" key="mu^li/ths" type="main" opt="n"><head extent="suff" lang="grc" opt="n" orth_orig="μῠλ-ίτης">μυλίτης</head> [<foreign lang="grc">ῑ</foreign>], <itype lang="grc" opt="n">ου</itype>, <gen lang="grc" opt="n">ὁ</gen>, <sense id="n69132.0" n="" level="1" opt="n">= μυλίας, λίθος <author>Gal.</author> 10.958,19.118, <bibl n="Perseus:abo:tlg,4029,003:2:5:4" default="NO"><author>Procop.</author> <title>Aed.</title> 2.5.4</bibl>. </sense><sense n="II" id="n69132.1" level="2" opt="n"> <i>molar tooth,</i> <author>Gal.</author> 14.722.</sense></div2>
 
  
-<div2 id="crossmullai/nw" orig_id="n69133" key="mullai/nw" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="μυλλαίνω">μυλλαίνω</head>, (<foreign lang="grc">μυλλός</foreign> A) <sense id="n69133.0" n="" level="1" opt="n"><i>distort the mouth, make mouths</i> or <i>mock at,</i> <author>Phot.</author> s.v. σιλλαίνει. <orth extent="full" lang="grc" opt="n">μυλλάς</orth>, <itype lang="grc" opt="n">άδος</itype>, <gen lang="grc" opt="n">ἡ</gen>, (<etym lang="grc" opt="n">μύλλω</etym>) <i>prostitute,</i> <author>Id.</author> (<foreign lang="grc">μυλάς</foreign> cod.), <author>Suid.</author> (v.l. μυλάς). <orth extent="full" lang="grc" opt="n">μυλλάω</orth>, = μυλλαίνω, in <tns opt="n">pf.</tns> <foreign lang="grc">μεμύλληκε,</foreign> <author>Hsch.</author> <orth extent="full" lang="grc" opt="n">μύλλη·</orth> <foreign lang="grc">λεῖα,</foreign> <author>Id.</author>; cf. <foreign lang="grc">μυμεῖ</foreign>. <orth extent="full" lang="grc" opt="n">μυλλίζω</orth>, = μυλλαίνω, <author>Phot.</author> and <author>Suid.</author> s.v. σιλλαίνει.</sense></div2>
+<div2 id="crossmullai/nw" orig_id="n69133" key="mullai/nw" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="μυλλαίνω">μυλλαίνω</head>, (<foreign lang="grc">μυλλός</foreign> A) <sense id="n69133.0" n="" level="1" opt="n"><i>distort the mouth, make mouths</i> or <i>mock at,</i> <author>Phot.</author> s.v. σιλλαίνει. </sense></div2>
+
+ 
+<div2 id="crossmulla/s" orig_id="n69133a" key="mulla/s" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="μυλλάς">μυλλάς</head>, <itype lang="grc" opt="n">άδος</itype>, <gen lang="grc" opt="n">ἡ</gen>, (<etym lang="grc" opt="n">μύλλω</etym>) <sense id="n69133a.0" n="" level="1" opt="n"><i>prostitute,</i> <author>Phot.</author> (<foreign lang="grc">μυλάς</foreign> cod.), <author>Suid.</author> (v.l. μυλάς). </sense></div2>
+
+ 
+<div2 id="crossmulla/w" orig_id="n69133b" key="mulla/w" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="μυλλάω">μυλλάω</head>, <sense id="n69133b.0" n="" level="1" opt="n">= μυλλαίνω, in <tns opt="n">pf.</tns> <foreign lang="grc">μεμύλληκε,</foreign> <author>Hsch.</author> </sense></div2>
+
+ 
+<div2 id="crossmu/llh" orig_id="n69133c" key="mu/llh" type="gloss" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="μύλλη·">μύλλη</head> <foreign lang="grc">λεῖα,</foreign> <author>Hsch.</author>; cf. <foreign lang="grc">μυμεῖ</foreign>. </div2>
+
+ 
+<div2 id="crossmulli/zw" orig_id="n69133d" key="mulli/zw" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="μυλλίζω">μυλλίζω</head>, <sense id="n69133d.0" n="" level="1" opt="n">= μυλλαίνω, <author>Phot.</author> and <author>Suid.</author> s.v. σιλλαίνει.</sense></div2>
 
  
 <div2 id="crossmu/llon" orig_id="n69134" key="mu/llon" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="μύλλον">μύλλον</head>, <gen lang="grc" opt="n">τό</gen>, <sense id="n69134.0" n="" level="1" opt="n"><i>lip,</i> <bibl n="Perseus:abo:tlg,0542,001:2:90" default="NO"><author>Poll.</author> 2.90</bibl>.</sense></div2>

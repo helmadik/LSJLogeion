@@ -2227,7 +2227,10 @@ Please report errors at logeion.uchicago.edu ("Report a Problem").
 <div2 id="crossselhno/fws" orig_id="n93651" key="selhno/fws" type="main" opt="n"><head extent="suff" lang="grc" opt="n" orth_orig="σεληνό-φως">σεληνόφως</head>, <itype lang="grc" opt="n">ωτος</itype>, <gen lang="grc" opt="n">τό</gen>, <sense id="n93651.0" n="" level="1" opt="n"><i>moonlight, moonshine,</i> <bibl n="Perseus:abo:tlg,0328,001:14" default="NO"><author>Chaerem.</author> 14</bibl>.</sense></div2>
 
  
-<div2 id="crossseli/ar" orig_id="n93652" key="seli/ar" type="gloss" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="σελίαρ·">σελίαρ</head> <foreign lang="grc">φοῖνιξ,</foreign> <author>Hsch.</author> <orth extent="full" lang="grc" opt="n">σελίγνιον</orth>, <orth extent="full" lang="grc" opt="n">σέλιγνις</orth>, v. σιλίγνιον, σίλιγνις.</div2>
+<div2 id="crossseli/ar" orig_id="n93652" key="seli/ar" type="gloss" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="σελίαρ·">σελίαρ</head> <foreign lang="grc">φοῖνιξ,</foreign> <author>Hsch.</author> </div2>
+
+ 
+<div2 id="crossseli/gnion" orig_id="n93652a" key="seli/gnion" type="gloss" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="σελίγνιον">σελίγνιον</head>, <orth extent="full" lang="grc" opt="n">σέλιγνις</orth>, v. σιλίγνιον, σίλιγνις.</div2>
 
  
 <div2 id="crossseli^dhfa/gos" orig_id="n93653" key="seli^dhfa/gos" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="σελῐδηφάγος">σελιδηφάγος</head> [<foreign lang="grc">ᾰ</foreign>], <itype lang="grc" opt="n">ον</itype>, (<etym lang="grc" opt="n">σελίς</etym>) <sense id="n93653.0" n="" level="1" opt="n"><i>devouring leaves of books,</i> of a bookworm, <bibl n="Perseus:abo:tlg,7000,001:9:251" default="NO"><title>AP</title> 9.251</bibl> (<author>Even.</author>).</sense></div2>
