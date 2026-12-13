@@ -2985,7 +2985,7 @@ Please report errors at logeion.uchicago.edu ("Report a Problem").
 <div2 id="crossbre/nqeios" orig_id="n20926" key="bre/nqeios" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="βρένθειος">βρένθειος</head>, <itype lang="grc" opt="n">α</itype>, <itype lang="grc" opt="n">ον</itype>, <sense id="n20926.0" n="" level="1" opt="n"><i>costly,</i> <cit><quote lang="grc">μύρον</quote> <bibl n="Perseus:abo:tlg,0009,001:94:19" default="NO"><author>Sapph.</author> 94.19 L.-P.</bibl></cit>; without <foreign lang="grc">μύρον,</foreign> <bibl n="Perseus:abo:tlg,0486,001:101:2" default="NO"><author>Pherecr.</author> 101.2</bibl>.</sense></div2>
 
  
-<div2 id="crossbrenqina/" orig_id="n20927" key="brenqina/" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="βρενθινά ">βρενθινά</head>( <orth extent="full" lang="grc" opt="n">βρενθία</orth> <author>Diogenian.</author> ap. <bibl n="Perseus:abo:tlg,4099,001:212:45" default="NO"><title>EM</title> 212.45</bibl>), <gen lang="grc" opt="n">τά</gen>, roots used by women to make face-paint, <author>Hsch.</author>; cf. <foreign lang="grc">β&lt;ρ&gt;ενθινῷ· ἀνθινῷ,</foreign> <author>Id.</author></div2>
+<div2 id="crossbrenqina/" orig_id="n20927" key="brenqina/" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="βρενθινά">βρενθινά</head> (<orth extent="full" lang="grc" opt="n">βρενθία</orth> <author>Diogenian.</author> ap. <bibl n="Perseus:abo:tlg,4099,001:212:45" default="NO"><title>EM</title> 212.45</bibl>), <gen lang="grc" opt="n">τά</gen>, roots used by women to make face-paint, <author>Hsch.</author>; cf. <foreign lang="grc">β&lt;ρ&gt;ενθινῷ· ἀνθινῷ,</foreign> <author>Id.</author></div2>
 
  
 <div2 id="crossbre/nqis" orig_id="n20928" key="bre/nqis" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="βρένθις">βρένθις</head>, Cypr., <sense id="n20928.0" n="" level="1" opt="n">= θρίδαξ, <author>Nic.</author> <title>Fr.</title> 120 (<cit><quote lang="grc">-θιξ</quote> <author>Hsch.</author></cit>).</sense></div2>
@@ -3414,7 +3414,25 @@ Please report errors at logeion.uchicago.edu ("Report a Problem").
 <div2 id="crossbroulloku/peros" orig_id="n21068" key="broulloku/peros" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="βρουλλοκύπερος">βρουλλοκύπερος</head>, <gen lang="grc" opt="n">ἡ</gen>, a kind of <foreign lang="grc">κύπερος,</foreign> <bibl n="Perseus:abo:tlg,0718,001:132" default="NO"><author>Aët.</author> 1.132</bibl>.</div2>
 
  
-<div2 id="crossbroulo/s" orig_id="n21069" key="broulo/s" type="gloss" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="βρουλός·">βρουλός</head> <foreign lang="grc">πονηρός,</foreign> <author>Hsch.</author> <orth extent="full" lang="grc" opt="n">βροῦνος·</orth> <foreign lang="grc">ἐνεὸς ἢ μαινόμενος,</foreign> <author>Id.</author> <orth extent="full" lang="grc" opt="n">βρούξ·</orth> <foreign lang="grc">τράχηλος, βρόγχος,</foreign> <author>Id.</author> <orth extent="full" lang="grc" opt="n">βρούτιδες·</orth> <foreign lang="grc">γυναῖκες οὕτω καλούμεναι,</foreign> <author>Cyr.</author>, <author>Suid.</author> <orth extent="full" lang="grc" opt="n">βροῦτος</orth>, <sense id="n21069.0" n="" level="1" opt="n">= βρῦτος, <author>Hsch.</author> <orth extent="full" lang="grc" opt="n">βροῦχαλ·</orth> <foreign lang="grc">θερμός,</foreign> <author>Id.</author> <orth extent="full" lang="grc" opt="n">βρούχετος·</orth> <foreign lang="grc">βάρβαρος</foreign>: also, = βάτραχος (Cypr.), <author>Id.</author></sense></div2>
+<div2 id="crossbroulo/s" orig_id="n21069" key="broulo/s" type="gloss" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="βρουλός·">βρουλός</head> <foreign lang="grc">πονηρός,</foreign> <author>Hsch.</author> </div2>
+
+ 
+<div2 id="crossbrou=nos" orig_id="n21069a" key="brou=nos" type="gloss" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="βροῦνος·">βροῦνος</head> <foreign lang="grc">ἐνεὸς ἢ μαινόμενος,</foreign> <author>Hsch.</author> </div2>
+
+ 
+<div2 id="crossbrou/c" orig_id="n21069b" key="brou/c" type="gloss" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="βρούξ·">βρούξ</head> <foreign lang="grc">τράχηλος, βρόγχος,</foreign> <author>Hsch.</author> </div2>
+
+ 
+<div2 id="crossbrou/tides" orig_id="n21069c" key="brou/tides" type="gloss" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="βρούτιδες·">βρούτιδες</head> <foreign lang="grc">γυναῖκες οὕτω καλούμεναι,</foreign> <author>Cyr.</author>, <author>Suid.</author> </div2>
+
+ 
+<div2 id="crossbrou=tos" orig_id="n21069d" key="brou=tos" type="gloss" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="βροῦτος">βροῦτος</head>, = βρῦτος, <author>Hsch.</author> </div2>
+
+ 
+<div2 id="crossbrou=xal" orig_id="n21069e" key="brou=xal" type="gloss" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="βροῦχαλ·">βροῦχαλ</head> <foreign lang="grc">θερμός,</foreign> <author>Hsch.</author> </div2>
+
+ 
+<div2 id="crossbrou/xetos" orig_id="n21069f" key="brou/xetos" type="gloss" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="βρούχετος·">βρούχετος</head> <foreign lang="grc">βάρβαρος</foreign>: also, = βάτραχος (Cypr.), <author>Hsch.</author></div2>
 
  
 <div2 id="crossbroxeto/s" orig_id="n21070" key="broxeto/s" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="βροχετός">βροχετός</head>, <gen lang="grc" opt="n">ὁ</gen>, (<etym lang="grc" opt="n">βρέχω</etym>) <sense id="n21070.0" n="" level="1" opt="n"><i>wetting, rain,</i> <bibl n="Perseus:abo:tlg,7000,001:6:21:3" default="NO"><title>AP</title> 6.21.3</bibl>.</sense></div2>
