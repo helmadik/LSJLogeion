@@ -2177,7 +2177,7 @@ Please report errors at logeion.uchicago.edu ("Report a Problem").
 <div2 id="crosse)rre/qhn" orig_id="n42692a" key="e)rre/qhn" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="ἐρρέθην">ἐρρέθην</head>, v. ἐρῶ.</div2>
 
  
-<div2 id="crosse)/rreiqros" orig_id="n42693" key="e)/rreiqros" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="ἔρρειθρος">ἔρρειθρος</head>, <itype lang="grc" opt="n">ον</itype>, <sense id="n42693.0" n="" level="1" opt="n"><i>canalized,</i> <author>Hero</author> <title>*Geom.</title> 23.68.</sense></div2>
+<div2 id="crosse)/rreiqros" orig_id="n42693" key="e)/rreiqros" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="ἔρρειθρος">ἔρρειθρος</head>, <itype lang="grc" opt="n">ον</itype>, <sense id="n42693.0" n="" level="1" opt="n"><i>canalized,</i> <bibl n="Perseus:abo:tlg,0559,009:23:68"><author>Hero</author> <title>Geom.</title> 23.68</bibl>.</sense></div2>
 
  
 <div2 id="crosse)rrenti/" orig_id="n42694" key="e)rrenti/" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="ἐρρεντί">ἐρρεντί</head>, <pos opt="n">Adv.</pos> (said to be formed from a <mood opt="n">part.</mood> <foreign lang="grc">ἐρρείς,</foreign> as if from <foreign lang="grc">ἐρρῶ </foreign> (<etym lang="grc" opt="n">*ἔρρημι</etym>), <sense id="n42694.0" n="" level="1" opt="n">= ἔρρω), of unknown meaning, <bibl n="Perseus:abo:tlg,0383,001:130" default="NO"><author>Alc.</author> 130</bibl> ; perh. cf. <foreign lang="grc">ἐρόντι.</foreign></sense></div2>
@@ -2216,7 +2216,7 @@ Please report errors at logeion.uchicago.edu ("Report a Problem").
 <div2 id="cross*)/erros" orig_id="n42705" key="*)/erros" type="gloss" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="Ἔρρος·">Ἔρρος</head> <foreign lang="grc">ὁ Ζεύς,</foreign> <author>Hsch.</author> (Perh. cf. <foreign lang="grc">Ἕρσος.</foreign>) </div2>
 
  
-<div2 id="crosse)/rrous" orig_id="n42706" key="e)/rrous" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="ἔρρους">ἔρρους</head>, <itype lang="grc" opt="n">ουν</itype>, (<etym lang="grc" opt="n">ἐν, ῥόος</etym>) <sense id="n42706.0" n="" level="1" opt="n"><i>irrigated,</i> <author>Hero</author> <title>*Geom.</title> 23.68.</sense></div2>
+<div2 id="crosse)/rrous" orig_id="n42706" key="e)/rrous" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="ἔρρους">ἔρρους</head>, <itype lang="grc" opt="n">ουν</itype>, (<etym lang="grc" opt="n">ἐν, ῥόος</etym>) <sense id="n42706.0" n="" level="1" opt="n"><i>irrigated,</i> <bibl n="Perseus:abo:tlg,0559,009:23:68"><author>Hero</author> <title>Geom.</title> 23.68</bibl>.</sense></div2>
 
  
 <div2 id="crosse)rruqmisme/nws" orig_id="n42707" key="e)rruqmisme/nws" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="ἐρρυθμισμένως">ἐρρυθμισμένως</head>, <pos opt="n">Adv.</pos> <tns opt="n">pf.</tns> <mood opt="n">part.</mood> <gramGrp opt="n"><gram type="voice" opt="n">Pass.</gram></gramGrp>, (<etym lang="grc" opt="n">ῥυθμίζω</etym>) <sense id="n42707.0" n="" level="1" opt="n"><i>gracefully,</i> <cit><quote lang="grc">ἀναθορεῖν</quote> <bibl n="Perseus:abo:tlg,0385,001:79:16" default="NO"><author>D.C.</author> 79.16</bibl></cit>.</sense></div2>
@@ -3684,7 +3684,7 @@ Please report errors at logeion.uchicago.edu ("Report a Problem").
 <div2 id="crosse(teropla^th/s" orig_id="n43187" key="e(teropla^th/s" type="main" opt="n"><head extent="suff" lang="grc" opt="n" orth_orig="ἑτερο-πλᾰτής">ἑτεροπλατής</head>, <itype lang="grc" opt="n">ές</itype>, <sense id="n43187.0" n="" level="1" opt="n"><i>with unequal sides,</i> of beams, <bibl n="Perseus:abo:tlg,1165,001:161:12" default="NO"><author>Apollod.</author> <title>Poliorc.</title> 161.12</bibl>:</sense></div2>
 
  
-<div2 id="crosse(teropla^te/w" orig_id="n43188" key="e(teropla^te/w" type="main" opt="n"><head extent="suff" lang="grc" opt="n" orth_orig="ἑτερο-πλᾰτέω">ἑτεροπλατέω</head>, <sense id="n43188.0" n="" level="1" opt="n"><i>vary in breadth,</i> <author>Hero</author> <title>*Mens.</title> 59.</sense></div2>
+<div2 id="crosse(teropla^te/w" orig_id="n43188" key="e(teropla^te/w" type="main" opt="n"><head extent="suff" lang="grc" opt="n" orth_orig="ἑτερο-πλᾰτέω">ἑτεροπλατέω</head>, <sense id="n43188.0" n="" level="1" opt="n"><i>vary in breadth,</i> <bibl n="Perseus:abo:tlg,0559,011:59"><author>Hero</author> <title>Mens.</title> 59</bibl>.</sense></div2>
 
  
 <div2 id="crosse(tero/pleuros" orig_id="n43189" key="e(tero/pleuros" type="main" opt="n"><head extent="suff" lang="grc" opt="n" orth_orig="ἑτερό-πλευρος">ἑτερόπλευρος</head>, <itype lang="grc" opt="n">ον</itype>, <sense id="n43189.0" n="" level="1" opt="n"><i>with two visible faces,</i> <cit><quote lang="grc">λίθοι</quote> <title>SIG</title> 247 ii 70</cit> (<placeName>Delph.</placeName>, <date>iv B.C.</date>); cf. <foreign lang="grc">ἁτερόπλευρος</foreign>. </sense><sense n="II" id="n43189.1" level="2" opt="n"> <i>with unequal sides,</i> <bibl n="Perseus:abo:tlg,0068,001:267" default="NO"><author>Scymn.</author> 267</bibl>.</sense></div2>
