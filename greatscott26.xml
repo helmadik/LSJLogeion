@@ -5286,7 +5286,7 @@ Please report errors at logeion.uchicago.edu ("Report a Problem").
 <div2 id="crosse)piyalmo/s" orig_id="n41711" key="e)piyalmo/s" type="main" opt="n"><head extent="suff" lang="grc" opt="n" orth_orig="ἐπι-ψαλμός">ἐπιψαλμός</head>, <gen lang="grc" opt="n">ὁ</gen>, <sense id="n41711.0" n="" level="1" opt="n"><i>accompaniment</i> on a stringed instrument, <bibl n="Perseus:abo:tlg,0363,010:2:12" default="NO"><author>Ptol.</author> <title>Harm.</title> 2.12</bibl>.</sense></div2>
 
  
-<div2 id="crosse)piyammi/zw" orig_id="n41712" key="e)piyammi/zw" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="ἐπιψαμμίζω">ἐπιψαμμίζω</head>, <sense id="n41712.0" n="" level="1" opt="n"><i>cover with sand,</i> <author>Hero</author> <title>*Geom.</title> 23.68.</sense></div2>
+<div2 id="crosse)piyammi/zw" orig_id="n41712" key="e)piyammi/zw" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="ἐπιψαμμίζω">ἐπιψαμμίζω</head>, <sense id="n41712.0" n="" level="1" opt="n"><i>cover with sand,</i> <bibl n="Perseus:abo:tlg,0559,009:23:68"><author>Hero</author> <title>Geom.</title> 23.68</bibl>.</sense></div2>
 
  
 <div2 id="crosse)piyau/dhn" orig_id="n41713" key="e)piyau/dhn" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="ἐπι-ψαύδην">ἐπιψαύδην</head>, <pos opt="n">Adv.</pos> <sense id="n41713.0" n="" level="1" opt="n"><i>grazing,</i> gloss on  ἐπιλίγδην, Sch. <bibl n="Perseus:abo:tlg,0012,001:17:599"><title>Il.</title> 17.599</bibl>, cf. <author>Suid.</author></sense></div2>
@@ -6136,7 +6136,7 @@ Please report errors at logeion.uchicago.edu ("Report a Problem").
 <div2 id="crosse(ptapla^nh/s" orig_id="n41993" key="e(ptapla^nh/s" type="main" opt="n"><head extent="suff" lang="grc" opt="n" orth_orig="ἑπτα-πλᾰνής">ἑπταπλανής</head>, <itype lang="grc" opt="n">ές</itype>, <sense id="n41993.0" n="" level="1" opt="n"><i>with seven revolutions,</i> <abbr>v.l.</abbr> in <author>Secund.</author> <title>Sent.</title> I.</sense></div2>
 
  
-<div2 id="crosse(ptapla^sia/zw" orig_id="n41994" key="e(ptapla^sia/zw" type="main" opt="n"><head extent="suff" lang="grc" opt="n" orth_orig="ἑπτα-πλᾰσιάζω">ἑπταπλασιάζω</head>, <sense id="n41994.0" n="" level="1" opt="n"><i>multiply seven times,</i> <bibl n="Perseus:abo:tlg,4066,003:98" default="NO"><author>Dam.</author> <title>Pr.</title> 98</bibl>, <author>Hero</author> <title>*Geom.</title> 17.7: hence, <orth extent="suff" lang="grc" opt="n">ἑπτα-πλᾰσιασμός</orth>, <gen lang="grc" opt="n">ὁ</gen>, ib. 3 3:</sense></div2>
+<div2 id="crosse(ptapla^sia/zw" orig_id="n41994" key="e(ptapla^sia/zw" type="main" opt="n"><head extent="suff" lang="grc" opt="n" orth_orig="ἑπτα-πλᾰσιάζω">ἑπταπλασιάζω</head>, <sense id="n41994.0" n="" level="1" opt="n"><i>multiply seven times,</i> <bibl n="Perseus:abo:tlg,4066,003:98"><author>Dam.</author> <title>Pr.</title> 98</bibl>, <bibl n="Perseus:abo:tlg,0559,009:17:7"><author>Hero</author> <title>Geom.</title> 17.7</bibl>: hence, <orth extent="suff" lang="grc" opt="n">ἑπτα-πλᾰσιασμός</orth>, <gen lang="grc" opt="n">ὁ</gen>, <bibl n="Perseus:abo:tlg,0559,009:17:33">ib. 33</bibl>.</sense></div2>
 
  
 <div2 id="crosse(ptapla^sie/fektos" orig_id="n41995" key="e(ptapla^sie/fektos" type="main" opt="n"><head extent="suff" lang="grc" opt="n" orth_orig="ἑπτα-πλᾰσιέφεκτος">ἑπταπλασιέφεκτος</head> <foreign lang="grc">λόγος</foreign> <sense id="n41995.0" n="" level="1" opt="n">ratio <i>of 7 1/6 : 1,</i> <bibl n="Perseus:abo:tlg,4036,002:4:109" default="NO"><author>Procl.</author> <title>Hyp.</title> 4.109</bibl>.</sense></div2>

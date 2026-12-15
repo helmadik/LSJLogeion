@@ -4292,7 +4292,7 @@ Please report errors at logeion.uchicago.edu ("Report a Problem").
 <div2 id="crosse)nenhkonta^moiri/a" orig_id="n35381" key="e)nenhkonta^moiri/a" type="main" opt="n"><head extent="suff" lang="grc" opt="n" orth_orig="ἐνενηκοντᾰ-μοιρία">ἐνενηκονταμοιρία</head>, <gen lang="grc" opt="n">ἡ</gen>, <sense id="n35381.0" n="" level="1" opt="n"><i>arc of ninety degrees,</i> Pancharius ap. <author>Heph.</author> Astr. <bibl n="Perseus:abo:tlg,1402,001:2:201" default="NO">2.11 [2.201]</bibl>.</sense></div2>
 
  
-<div2 id="crosse)nenhkonta^pe/nte" orig_id="n35382" key="e)nenhkonta^pe/nte" type="main" opt="n"><head extent="suff" lang="grc" opt="n" orth_orig="ἐνενηκοντᾰ-πέντε">ἐνενηκονταπέντε</head>, <sense id="n35382.0" n="" level="1" opt="n"><i>ninety-five,</i> <author>Hero</author> <title>*Geom.</title> 17.5.</sense></div2>
+<div2 id="crosse)nenhkonta^pe/nte" orig_id="n35382" key="e)nenhkonta^pe/nte" type="main" opt="n"><head extent="suff" lang="grc" opt="n" orth_orig="ἐνενηκοντᾰ-πέντε">ἐνενηκονταπέντε</head>, <sense id="n35382.0" n="" level="1" opt="n"><i>ninety-five,</i> <bibl n="Perseus:abo:tlg,0559,009:17:5"><author>Hero</author> <title>Geom.</title> 17.5</bibl>.</sense></div2>
 
  
 <div2 id="crosse)nenhkonta^/phxus" orig_id="n35383" key="e)nenhkonta^/phxus" type="main" opt="n"><head extent="suff" lang="grc" opt="n" orth_orig="ἐνενηκοντᾰ-πηχυς">ἐνενηκοντάπηχυς</head>, <gen lang="grc" opt="n">ὁ</gen>, <gen lang="grc" opt="n">ἡ</gen>, <sense id="n35383.0" n="" level="1" opt="n"><i>ninety cubits long,</i> <cit><quote lang="grc">θύρσος</quote> <bibl n="Perseus:abo:tlg,1240,001:2" default="NO"><author>Callix.</author> 2</bibl></cit>.</sense></div2>
@@ -5747,7 +5747,7 @@ Please report errors at logeion.uchicago.edu ("Report a Problem").
 <div2 id="crosse)/nnion" orig_id="n35860" key="e)/nnion" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="ἔννιον">ἔννιον</head>, <gen lang="grc" opt="n">τό</gen>, <sense id="n35860.0" n="" level="1" opt="n"><i>handle of an oar,</i> <author>Hsch.</author></sense></div2>
 
  
-<div2 id="crosse)nnitro/gews" orig_id="n35861" key="e)nnitro/gews" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="ἐννιτρόγεως">ἐννιτρόγεως</head>, <itype lang="grc" opt="n">ων</itype>, <sense id="n35861.0" n="" level="1" opt="n"><i>with soil impregnated with nitre,</i> <author>Hero</author> <title>*Geom.</title> 23.68.</sense></div2>
+<div2 id="crosse)nnitro/gews" orig_id="n35861" key="e)nnitro/gews" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="ἐννιτρόγεως">ἐννιτρόγεως</head>, <itype lang="grc" opt="n">ων</itype>, <sense id="n35861.0" n="" level="1" opt="n"><i>with soil impregnated with nitre,</i> <bibl n="Perseus:abo:tlg,0559,009:23:68"><author>Hero</author> <title>Geom.</title> 23.68</bibl>.</sense></div2>
 
  
 <div2 id="cross*)ennodi/a" orig_id="n35862" key="*)ennodi/a" type="main" opt="n"><head extent="full" lang="grc" opt="n" orth_orig="Ἐννοδία">Ἐννοδία</head>, v. ἐνόδιος.</div2>
